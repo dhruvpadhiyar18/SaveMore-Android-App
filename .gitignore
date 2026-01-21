@@ -1,0 +1,16 @@
+# IDE files
+.idea/
+*.iml
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# Mac-specific
+.DS_Store
+
+# Captures and logs
+*.hprof
+*.keystore
+*.log
